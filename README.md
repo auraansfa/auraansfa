@@ -16,7 +16,7 @@ Welcome to my GitHub profile! I enjoy turning repetitive work into smart, automa
   <img src="https://skillicons.dev/icons?i=python,js,nodejs,express,prisma,postgres,docker,git,github,vscode" />
 </p>
 
-**AI & Automation:** n8n • LLM / AI Agent • OpenRouter • RAG • MCP • OCR • Google Sheets API • Telegram Bot • WhatsApp (WAHA)
+**AI & Automation:** n8n • LLM / AI Agent • OpenRouter • RAG • MCP • OCR • Google Sheets API • Telegram Bot • WhatsApp (WAHA)• Docker
 
 ---
 
