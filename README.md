@@ -25,9 +25,6 @@ Welcome to my GitHub profile! I enjoy turning repetitive work into smart, automa
 
 **AI & Automation:** n8n • LLM / AI Agent • OpenRouter • RAG • MCP • OCR • Google Sheets API • Telegram Bot • WhatsApp (WAHA) • Docker • JavaScript • HTML • CSS
 
-<br>
----
-
 ## 🌱 Currently Learning
 
 - 🤖 AI Agents, RAG, and MCP
