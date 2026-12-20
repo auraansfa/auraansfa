@@ -26,17 +26,6 @@ Welcome to my GitHub profile! I enjoy turning repetitive work into smart, automa
 **AI & Automation:** n8n • LLM / AI Agent • OpenRouter • RAG • MCP • OCR • Google Sheets API • Telegram Bot • WhatsApp (WAHA) • Docker • JavaScript • HTML • CSS
 
 <br>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Gmail Automation Agent**](https://github.com/USERNAME/REPO) | Reads incoming emails, classifies them with AI, logs them to a spreadsheet, and sends a notification | n8n, OpenRouter, JavaScript, Google Sheets, Telegram |
-| [**Document Archiving Automation**](https://github.com/USERNAME/REPO) | Automates document archiving: OCR, AI data extraction, then saved to a spreadsheet | n8n, OCR.space, AI Agent, Google Drive, Google Sheets |
-| [**WhatsApp Customer Chatbot**](https://github.com/USERNAME/REPO) | Natural-language customer service bot with admin control over the AI | n8n, WAHA, AI Agent |
-
 ---
 
 ## 🌱 Currently Learning
